@@ -1,0 +1,33 @@
+{
+  "name": "@goldbean/x402-sdk",
+  "version": "1.0.0",
+  "description": "Add x402 USDC micropayments to your MCP Server in 5 lines of code. EIP-3009 signature verification + on-chain tx verification on Base L2.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/index.test.js",
+    "build": "node src/index.js"
+  },
+  "keywords": [
+    "x402",
+    "micropayments",
+    "mcp",
+    "usdc",
+    "base",
+    "eip-3009",
+    "ai-payments",
+    "api-monetization"
+  ],
+  "author": "GoldBean <wuzenghai616@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/wuzenghai616-lang/goldbean-x402-sdk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuzenghai616-lang/goldbean-x402-sdk.git"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0"
+  },
+  "peerDependencies": {
+    "express": "^4.0.0 || ^5.0.0"
+  }
+}
